@@ -6,13 +6,13 @@
 
 <table>
 <tr>
-<td width="42%"><a href="https://github.com/0x90-codes/cryptoscope"><img width="100%" src="./chip.jpg" alt="Exploded silicon layers"></a></td>
+<td width="42%"><a href="https://github.com/0x90-codes/cryptoscope"><img width="100%" src="https://raw.githubusercontent.com/0x90-codes/0x90-codes/010c73500737225657e1278f61a2c4af9c409846/chip.jpg" alt="Exploded silicon layers"></a></td>
 <td><h3><a href="https://github.com/0x90-codes/cryptoscope">CryptoScope</a></h3>
 Release identification and build provenance under incomplete evidence.<br><br>
 <code>Python</code> <code>ELF</code> · <a href="https://github.com/0x90-codes/cryptoscope/blob/main/EXPERIMENT.md">Experiment ↗</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/0x90-codes/pointform"><img width="100%" src="./points.jpg" alt="A sculpture dissolving into a point cloud"></a></td>
+<td><a href="https://github.com/0x90-codes/pointform"><img width="100%" src="https://raw.githubusercontent.com/0x90-codes/0x90-codes/010c73500737225657e1278f61a2c4af9c409846/points.jpg" alt="A sculpture dissolving into a point cloud"></a></td>
 <td><h3><a href="https://github.com/0x90-codes/pointform">Pointform</a></h3>
 Reconstruct images as particles, meshes and contours.<br><br>
 <code>WebGL</code> <code>Graphics</code></td>
