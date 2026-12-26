@@ -6,13 +6,7 @@
 
 <table>
 <tr>
-<td width="42%"><a href="https://0x90-codes.github.io/axiom/"><img width="100%" src="https://0x90-codes.github.io/circuit.svg" alt="Axiom arithmetic circuit"></a></td>
-<td><h3><a href="https://github.com/0x90-codes/axiom">Axiom</a></h3>
-Trace a circuit by hand, then prove its output with Groth16.<br><br>
-<code>Rust</code> · <a href="https://0x90-codes.github.io/axiom/">Open the notebook ↗</a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/0x90-codes/cryptoscope"><img width="100%" src="https://0x90-codes.github.io/transfer.svg" alt="CryptoScope experiment results"></a></td>
+<td width="42%"><a href="https://github.com/0x90-codes/cryptoscope"><img width="100%" src="https://0x90-codes.github.io/transfer.svg" alt="CryptoScope experiment results"></a></td>
 <td><h3><a href="https://github.com/0x90-codes/cryptoscope">CryptoScope</a></h3>
 Release identification and build provenance under incomplete evidence.<br><br>
 <code>Python</code> <code>ELF</code> · <a href="https://github.com/0x90-codes/cryptoscope/blob/main/EXPERIMENT.md">Experiment ↗</a></td>
