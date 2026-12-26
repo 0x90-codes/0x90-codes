@@ -1,4 +1,4 @@
-<a href="https://0x90-codes.github.io/"><img width="100%" src="./eclipse.jpg" alt="0x90-codes · Systems engineering and security research"></a>
+<a href="https://0x90-codes.github.io/"><img width="100%" src="https://raw.githubusercontent.com/0x90-codes/0x90-codes/main/eclipse.jpg" alt="0x90-codes · Systems engineering and security research"></a>
 
 <p align="center"><a href="https://0x90-codes.github.io/"><strong>Explore the interactive portfolio ↗</strong></a></p>
 
@@ -31,4 +31,4 @@ A software raycaster for truecolor terminals.<br><br>
 </tr>
 </table>
 
-<a href="https://0x90-codes.github.io/"><img width="100%" src="./horizon.svg" alt="Glacial Eclipse · Visit 0x90-codes.github.io"></a>
+<a href="https://0x90-codes.github.io/"><img width="100%" src="https://raw.githubusercontent.com/0x90-codes/0x90-codes/main/horizon.svg" alt="Glacial Eclipse · Visit 0x90-codes.github.io"></a>
