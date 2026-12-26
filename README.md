@@ -30,5 +30,3 @@ A software raycaster for truecolor terminals.<br><br>
 <code>C11</code> <code>ANSI</code></td>
 </tr>
 </table>
-
-<a href="https://0x90-codes.github.io/"><img width="100%" src="https://raw.githubusercontent.com/0x90-codes/0x90-codes/main/horizon.svg" alt="Glacial Eclipse · Visit 0x90-codes.github.io"></a>
